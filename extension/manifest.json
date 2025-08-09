@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "QuickCheck Deployable Extension",
+  "version": "1.0.0",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

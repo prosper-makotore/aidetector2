@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: quickcheck-deployable-server
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GOOGLE_KEY
+        sync: false
+      - key: GOOGLE_CX
+        sync: false
